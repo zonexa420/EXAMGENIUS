@@ -1,0 +1,91 @@
+﻿Course,Unit,MCQs,Short Answers,Long Answers,Total,Targets Met
+AAS101E - Quantum Physics and Applications,1 - Fundamentals of Quantum Mechanics,31,17,15,63,Yes
+AAS101E - Quantum Physics and Applications,2 - Quantum Theory of Solids,30,16,15,61,Yes
+AAS101E - Quantum Physics and Applications,3 - Quantum Computing and Communication,31,16,15,62,Yes
+AAS101E - Quantum Physics and Applications,4 - Photonics,32,17,15,64,Yes
+AAS101E - Quantum Physics and Applications,5 - Superconductors and Nanomaterials,31,18,15,64,Yes
+AAS102D - Applied Chemistry for Smart Systems,1 - Chemistry of Hardware Materials,30,15,15,60,Yes
+AAS102D - Applied Chemistry for Smart Systems,2 - Energy Storage and Power Chemistry,30,15,15,60,Yes
+AAS102D - Applied Chemistry for Smart Systems,3 - Sensors and Chemical Detection,30,15,15,60,Yes
+AAS102D - Applied Chemistry for Smart Systems,4 - Nanomaterials and Functional Materials,30,15,15,60,Yes
+AAS102D - Applied Chemistry for Smart Systems,5 - Green Chemistry and E-waste Management,30,15,15,60,Yes
+AAS103D - Calculus and Linear Algebra,1 - Calculus of Several Variables,30,15,15,60,Yes
+AAS103D - Calculus and Linear Algebra,2 - Multiple Integrals,30,15,15,60,Yes
+AAS103D - Calculus and Linear Algebra,3 - Vector Calculus,30,15,15,60,Yes
+AAS103D - Calculus and Linear Algebra,4 - Matrices,30,15,15,60,Yes
+AAS103D - Calculus and Linear Algebra,5 - Introduction to Vector Spaces,30,15,15,60,Yes
+AEE101A - Fundamentals of Electrical Engineering,1 - Basic Electrical Quantities and DC Circuits,30,15,15,60,Yes
+AEE101A - Fundamentals of Electrical Engineering,2 - AC Circuits,30,15,15,60,Yes
+AEE101A - Fundamentals of Electrical Engineering,3 - Three-Phase Systems,30,15,15,60,Yes
+AEE101A - Fundamentals of Electrical Engineering,4 - Magnetic Circuits and Transformers,30,15,15,60,Yes
+AEE101A - Fundamentals of Electrical Engineering,5 - Electrical Machines and Emerging Electrical Systems,30,15,15,60,Yes
+AEC101A - Fundamentals of Electronics Engineering,1 - Diodes and Power-Supply Circuits,30,15,15,60,Yes
+AEC101A - Fundamentals of Electronics Engineering,2 - Transistors as Switches and Amplifiers,30,15,15,60,Yes
+AEC101A - Fundamentals of Electronics Engineering,3 - Operational Amplifiers,30,15,15,60,Yes
+AEC101A - Fundamentals of Electronics Engineering,4 - Digital Electronics Basics,30,15,15,60,Yes
+AEC101A - Fundamentals of Electronics Engineering,5 - Electronic Systems and Emerging Applications,30,15,15,60,Yes
+ACS101 - Programming Languages,1 - C Programming Basics,30,15,15,60,Yes
+ACS101 - Programming Languages,2 - C Decision Making and Control Flow,30,15,15,60,Yes
+ACS101 - Programming Languages,3 - C Advanced Programming Concepts,30,15,15,60,Yes
+ACS101 - Programming Languages,4 - Python Introduction,30,15,15,60,Yes
+ACS101 - Programming Languages,5 - Python Data Structures and Emerging Applications,30,15,15,60,Yes
+AAS104 - Introduction to Indian Knowledge System,1 - Foundations of the Indian Knowledge System,30,15,15,60,Yes
+AAS104 - Introduction to Indian Knowledge System,"2 - Indian Mathematics, Astronomy and Scientific Thinking",30,15,15,60,Yes
+AAS104 - Introduction to Indian Knowledge System,"3 - Engineering, Technology and Material Sciences",30,15,15,60,Yes
+AAS104 - Introduction to Indian Knowledge System,"4 - Health, Wellness, Environment and Governance",30,15,15,60,Yes
+AAS104 - Introduction to Indian Knowledge System,"5 - Contemporary Relevance, AI and Applications of IKS",30,15,15,60,Yes
+AAS105 - Professional Communication and Technical Writing,1 - Professional Communication and Workplace Readiness,30,16,15,61,Yes
+AAS105 - Professional Communication and Technical Writing,2 - Grammar and Vocabulary for Technical Writing,30,16,15,61,Yes
+AAS105 - Professional Communication and Technical Writing,"3 - Public Speaking, Presentation and AI-Assisted Communication",30,16,15,61,Yes
+AAS105 - Professional Communication and Technical Writing,4 - Emotional Intelligence and Critical Thinking,30,15,15,60,Yes
+AAS105 - Professional Communication and Technical Writing,"5 - Leadership, Workplace Well-being and Mindful Communication",30,15,15,60,Yes
+AAI101 - Introduction to AI and Prompt Engineering,1 - Introduction to Artificial Intelligence,30,15,15,60,Yes
+AAI101 - Introduction to AI and Prompt Engineering,2 - Core AI Concepts,30,15,15,60,Yes
+AAI101 - Introduction to AI and Prompt Engineering,3 - Generative AI and Large Language Models,30,15,15,60,Yes
+AAI101 - Introduction to AI and Prompt Engineering,4 - AI Applications Across Engineering Domains,30,15,15,60,Yes
+AAI101 - Introduction to AI and Prompt Engineering,5 - Prompt Engineering,30,15,15,60,Yes
+AME101A - Fundamentals of Mechanical Engineering,1 - Engineering Mechanics and Strength of Materials,30,15,15,60,Yes
+AME101A - Fundamentals of Mechanical Engineering,2 - Thermodynamics and Heat Transfer Basics,30,15,15,60,Yes
+AME101A - Fundamentals of Mechanical Engineering,3 - Machine Elements and Power Transmission,30,15,15,60,Yes
+AME101A - Fundamentals of Mechanical Engineering,4 - Manufacturing Processes,30,15,15,60,Yes
+AME101A - Fundamentals of Mechanical Engineering,"5 - Mechatronics, Robotics and Emerging Mechanical Systems",30,15,15,60,Yes
+AAS151 - Applied Physics Lab,1 - List of Experiments (any ten),30,15,15,60,Yes
+AAS152D - Applied Chemistry for Smart Systems Lab,1 - Hardware Materials Experiments,30,15,15,60,Yes
+AAS152D - Applied Chemistry for Smart Systems Lab,2 - Energy Storage Experiments,30,15,15,60,Yes
+AAS152D - Applied Chemistry for Smart Systems Lab,3 - Sensor and Detection Experiments,30,15,15,60,Yes
+AAS152D - Applied Chemistry for Smart Systems Lab,4 - Nanomaterial and Coating Experiments,30,15,15,60,Yes
+AAS152D - Applied Chemistry for Smart Systems Lab,5 - Green Chemistry and E-waste Experiments,30,15,15,60,Yes
+AEE151A - Electrical Engineering Lab,1 - DC Circuit Experiments,30,15,15,60,Yes
+AEE151A - Electrical Engineering Lab,2 - AC Circuit Experiments,30,15,15,60,Yes
+AEE151A - Electrical Engineering Lab,3 - Three-Phase Experiments,30,15,15,60,Yes
+AEE151A - Electrical Engineering Lab,4 - Transformer Experiments,30,15,15,60,Yes
+AEE151A - Electrical Engineering Lab,"5 - Machines, PV and Safety Experiments",30,15,15,60,Yes
+AEC151A - Electronics Engineering Lab,1 - Diode Experiments,30,15,15,60,Yes
+AEC151A - Electronics Engineering Lab,2 - Transistor Switching Experiments,30,15,15,60,Yes
+AEC151A - Electronics Engineering Lab,3 - Operational-Amplifier Experiments,30,15,15,60,Yes
+AEC151A - Electronics Engineering Lab,4 - Digital-Electronics Experiments,30,15,15,60,Yes
+AEC151A - Electronics Engineering Lab,5 - Emerging Electronics Experiments,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,"1 - Drawing standards, sheet layout and CAD environment",30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,2 - Geometric constructions and engineering curves,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,3 - Orthographic projection of points and lines,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,4 - Orthographic projection of planes and solids,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,5 - Sections of solids and true shape,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,6 - Development of lateral surfaces,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,7 - Isometric projection and drawing interpretation,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,8 - Geometric transformations and hardware drawing,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,9 - Computer-lab/server-room layout,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,10 - Solid modeling and STL export,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,11 - Script-driven and parametric drawing,30,15,15,60,Yes
+ACE151E - Computer-Aided Engineering Drawing Lab,12 - CSE-stream mini-project,30,15,15,60,Yes
+AID151 - Innovation & Design Thinking Lab (Project-Based Learning),1 - Introduction to Design Thinking and Innovation,30,15,15,60,Yes
+AID151 - Innovation & Design Thinking Lab (Project-Based Learning),2 - Empathize: Understanding the User,30,15,15,60,Yes
+AID151 - Innovation & Design Thinking Lab (Project-Based Learning),3 - Define and Ideate,30,15,15,60,Yes
+AID151 - Innovation & Design Thinking Lab (Project-Based Learning),4 - Prototype,30,15,15,60,Yes
+AID151 - Innovation & Design Thinking Lab (Project-Based Learning),"5 - Test, Iterate and Pitch",30,15,15,60,Yes
+AAS153 - Language Lab,1 - Interactive Communication Skills Lab,30,15,15,60,Yes
+AAS153 - Language Lab,2 - Computer-Assisted Language Learning,30,15,15,60,Yes
+AAC101 - Environment & Sustainability,1 - Environment and Ecosystems,30,15,15,60,Yes
+AAC101 - Environment & Sustainability,2 - Natural Resources and Conservation,30,15,15,60,Yes
+AAC101 - Environment & Sustainability,3 - Environmental Pollution,30,15,15,60,Yes
+AAC101 - Environment & Sustainability,4 - Climate Change and Sustainable Development,30,15,15,60,Yes
+AAC101 - Environment & Sustainability,"5 - Environmental Protection, Law and Engineers",30,15,15,60,Yes
